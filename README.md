@@ -33,7 +33,7 @@ MTC-Estimation-by-imu/
 ├── configs/
 │   ├── mtc_default.json     # ★ PPT 所用分析参数
 │   └── recorder.json        #   采集参数（串口号、IMU 蓝牙地址、上报频率…）
-├── data/                    # 放采集到的 CSV（不入库），列说明见 data/README.md
+├── data/                    # 示例数据（PPT 所用）；自己采集的 CSV 也放这里（默认不入库），列说明见 data/README.md
 ├── docs/                    # 方法说明与示例图
 └── tests/                   # 单元测试（合成步态 + 协议解析）
 ```
@@ -60,7 +60,7 @@ python -m unittest discover -s tests -t .
 
 ## 4. 使用示例：复现 PPT 结果
 
-1. 把 PPT 用的数据 `260815-2238_walk-foot-flat.csv` 放到 `data/`（数据不在仓库里，找师兄要）。
+1. PPT 用的数据已随仓库提供：`data/260815-2238_walk-foot-flat.csv`（右脚，平地直线行走约 68 s）。
 2. 运行：
 
 ```bash

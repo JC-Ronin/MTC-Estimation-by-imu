@@ -5,7 +5,8 @@ venv/
 .vscode/
 .idea/
 
-# 实验数据与结果不入库
+# 实验数据与结果不入库（PPT 示例数据除外）
 data/*
 !data/README.md
+!data/260815-2238_walk-foot-flat.csv
 results/

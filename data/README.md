@@ -1,8 +1,8 @@
 # data/
 
-采集得到的 CSV 放这里（`scripts/record_trial.py` 默认保存到本目录）。本目录下的数据文件不会提交到 git。
+采集得到的 CSV 放这里（`scripts/record_trial.py` 默认保存到本目录）。新采集的数据默认被 `.gitignore` 忽略，不会误提交。
 
-文件名：`年月日-时分_后缀.csv`，例如 `260815-2238_walk-foot-flat.csv`（PPT 用的就是这一份，需要的话找师兄拷贝）。
+文件名：`年月日-时分_后缀.csv`。仓库自带一份示例 `260815-2238_walk-foot-flat.csv`，即 2026-08-20 组会 PPT 所用数据，可直接复现 PPT 结果。
 
 ## 列说明
 
