@@ -1,0 +1,16 @@
+{
+  "_说明": "PPT（2026-08-20 大组会）结果所用参数，各键含义见 mtc_imu/config.py 与 docs/method.md",
+  "grf_threshold": 500.0,
+  "foot_flat_front5_threshold": 500.0,
+  "foot_flat_rear5_threshold": 500.0,
+  "foot_flat_min_duration_s": 0.08,
+  "foot_flat_fill_gap_s": 0.04,
+  "asz_lowpass_cutoff_hz": 18.0,
+  "cycle_resample_points": 101,
+  "min_cycle_duration_s": 0.4,
+  "mtc_min_peak_height_cm": 1.0,
+  "mtc_peak_prominence_cm": null,
+  "mtc_min_zero_grf_fraction": 1.0,
+  "cop_lowpass_cutoff_hz": 6.0,
+  "cop_lowpass_order": 4
+}

@@ -1,0 +1,24 @@
+{
+  "_说明": "采集参数（与 PPT 数据采集时一致）。换电脑/换设备时改 insole.port 和 imu.ble_address 即可",
+  "save_dir": "data",
+  "insole": {
+    "port": "COM23",
+    "baudrate": 460800,
+    "side": "right"
+  },
+  "imu": {
+    "ble_address": "1d:de:47:42:5b:41",
+    "notify_char": "0x0007",
+    "write_char": "0x0005",
+    "report_hz": 200,
+    "static_threshold_dm": 5,
+    "static_zero_speed_cm": 255,
+    "dynamic_zero_speed_cm": 0,
+    "barometer_filter": 1,
+    "compass_fusion_on": 0,
+    "gyro_filter": 1,
+    "accel_filter": 1,
+    "mag_filter": 5,
+    "report_tag": "0x0FFF"
+  }
+}

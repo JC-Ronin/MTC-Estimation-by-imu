@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.idea/
+
+# 实验数据与结果不入库
+data/*
+!data/README.md
+results/
